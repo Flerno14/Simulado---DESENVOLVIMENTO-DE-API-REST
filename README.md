@@ -7,7 +7,7 @@ Use um JDK 17 ou superior e um banco PostgreSQL vazio. O usuário do banco preci
 ```powershell
 $env:DB_URL = 'jdbc:postgresql://localhost:5432/reservas'
 $env:DB_USER = 'postgres'
-$env:DB_PASSWORD = 'sua-senha-do-banco'
+$env:DB_PASSWORD = 'senai'
 .\mvnw.cmd spring-boot:run
 ```
 
